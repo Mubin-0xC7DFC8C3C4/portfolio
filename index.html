@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tahmid Anwar Mubin — Data Scientist &amp; ML Engineer</title>
+  <meta name="description" content="Portfolio of Tahmid Anwar Mubin — B.Sc. CSE undergraduate building Machine Learning models, Data Science workflows, and full-stack AI applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("tam_portfolio_theme");
+        if (saved === "light" || saved === "dark") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Floating Top Navigation Bar -->
+  <header class="floating-nav-wrap" id="top-nav-wrap">
+    <nav class="floating-nav" aria-label="Primary Navigation">
+      <a href="#home" class="nav-pill active" data-section="home">Home</a>
+      <a href="#about" class="nav-pill" data-section="about">About</a>
+      <a href="#education" class="nav-pill" data-section="education">Education</a>
+      <a href="#projects" class="nav-pill" data-section="projects">Projects</a>
+      <a href="#skills" class="nav-pill" data-section="skills">Skills</a>
+      <a href="#contact" class="nav-pill" data-section="contact">Contact</a>
+      <button type="button" class="nav-search-btn" id="open-search-btn" aria-label="Search sections and projects" title="Search (Ctrl+K / Cmd+K)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Left Vertical Scroll Indicator -->
+  <aside class="scroll-rail" id="scroll-rail" aria-label="Section progress">
+    <div class="scroll-rail-line"></div>
+    <button type="button" class="rail-item active" data-target="home" aria-label="Jump to Home">
+      <span class="rail-dot"></span>
+      <span class="rail-label">Home</span>
+    </button>
+    <button type="button" class="rail-item" data-target="about" aria-label="Jump to About">
+      <span class="rail-dot"></span>
+      <span class="rail-label">About</span>
+    </button>
+    <button type="button" class="rail-item" data-target="education" aria-label="Jump to Education">
+      <span class="rail-dot"></span>
+      <span class="rail-label">Education</span>
+    </button>
+    <button type="button" class="rail-item" data-target="projects" aria-label="Jump to Projects">
+      <span class="rail-dot"></span>
+      <span class="rail-label">Projects</span>
+    </button>
+    <button type="button" class="rail-item" data-target="skills" aria-label="Jump to Skills">
+      <span class="rail-dot"></span>
+      <span class="rail-label">Skills</span>
+    </button>
+    <button type="button" class="rail-item" data-target="contact" aria-label="Jump to Contact">
+      <span class="rail-dot"></span>
+      <span class="rail-label">Contact</span>
+    </button>
+  </aside>
+
+  <!-- Main Portfolio View -->
+  <main id="portfolio-view">
+    <!-- Hero Section -->
+    <section id="home" class="section hero-section" data-observe>
+      <div class="container hero-container">
+        <div class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Available for work!</span>
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm a <span class="accent-mint">Data Scientist</span> who builds ML models &amp; works with AI
+        </h1>
+
+        <p class="hero-subtitle">
+          Computer Science &amp; Engineering undergraduate passionate about Machine Learning, Data Science, and AI. I build end-to-end ML workflows and full-stack web applications with Python, PyTorch, and React.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">
+            <span>Get in touch</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/tmubin" target="_blank" rel="noopener noreferrer" class="btn-circle" aria-label="LinkedIn Profile" title="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="https://github.com/Mubin-0xC7DFC8C3C4" target="_blank" rel="noopener noreferrer" class="btn-circle" aria-label="GitHub Profile" title="GitHub">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+        </div>
+
+        <div class="avatar-ring">
+          <img src="assets/profile.jpg" alt="Tahmid Anwar Mubin" class="avatar-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section about-section" data-observe>
+      <div class="container narrow-container">
+        <h2 class="section-heading">About Me</h2>
+
+        <p class="about-lead">
+          I'm Tahmid Anwar Mubin. I'm pursuing a B.Sc. in Computer Science &amp; Engineering at Metropolitan University. Currently, I'm focused on Machine Learning, Data Science, and AI—building hands-on projects and continuously sharpening my engineering skills.
+        </p>
+
+        <p class="about-meta">Open to DS / ML / AI</p>
+
+        <p class="about-cta-line">
+          If that sounds useful, <a href="#contact" class="inline-link">say hello in the contact section.</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section" data-observe>
+      <div class="container medium-container">
+        <div class="section-header">
+          <h2 class="section-heading">Education</h2>
+          <p class="section-subtitle">University degree first. School certificates are listed too.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-header">
+              <span class="timeline-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </span>
+              <h3 class="timeline-org">Metropolitan University</h3>
+            </div>
+            <p class="timeline-role">B.Sc. in Computer Science &amp; Engineering</p>
+            <p class="timeline-meta">
+              <span class="meta-icon" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </span>
+              <span>July 2023 - Present</span>
+              <span class="meta-sep">&middot;</span>
+              <span>Sylhet, Bangladesh</span>
+            </p>
+            <p class="timeline-desc">
+              Focusing on core computer science fundamentals, algorithms, database systems, and applied machine learning through academic and personal projects.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-header">
+              <span class="timeline-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </span>
+              <h3 class="timeline-org">Sylhet Government College</h3>
+            </div>
+            <p class="timeline-role">Higher Secondary Certificate (Science)</p>
+            <p class="timeline-meta">
+              <span>Sylhet, Bangladesh</span>
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-header">
+              <span class="timeline-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </span>
+              <h3 class="timeline-org">Sylhet Government Pilot High School</h3>
+            </div>
+            <p class="timeline-role">Secondary School Certificate (Science)</p>
+            <p class="timeline-meta">
+              <span>Sylhet, Bangladesh</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Projects Section -->
+    <section id="projects" class="section projects-section" data-observe>
+      <div class="container wide-container">
+        <div class="section-header">
+          <h2 class="section-heading">My Projects</h2>
+          <p class="section-subtitle">Selected work with a short case study for each project.</p>
+        </div>
+
+        <div class="filter-bar" id="project-filters" role="tablist" aria-label="Filter projects by technology">
+          <button type="button" class="filter-pill active" data-filter="All">All</button>
+          <button type="button" class="filter-pill" data-filter="Python">Python</button>
+          <button type="button" class="filter-pill" data-filter="Scikit-learn">Scikit-learn</button>
+          <button type="button" class="filter-pill" data-filter="XGBoost">XGBoost</button>
+          <button type="button" class="filter-pill" data-filter="Streamlit">Streamlit</button>
+          <button type="button" class="filter-pill" data-filter="TypeScript">TypeScript</button>
+          <button type="button" class="filter-pill" data-filter="React">React</button>
+          <button type="button" class="filter-pill" data-filter="PostgreSQL">PostgreSQL</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+
+        <div class="projects-more-wrap" id="projects-more-wrap">
+          <button type="button" class="btn-secondary-pill" id="projects-toggle-btn">
+            <span id="projects-toggle-text">See more (2)</span>
+            <svg id="projects-toggle-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section" data-observe>
+      <div class="container medium-container">
+        <div class="section-header">
+          <h2 class="section-heading">Skills</h2>
+          <p class="section-subtitle">Tools I use for ML, data work, and projects.</p>
+        </div>
+
+        <p class="skills-core">Core: Python &middot; Scikit-learn / PyTorch &middot; SQL &middot; ML / Full-Stack</p>
+
+        <div class="skills-icons-row" id="skills-icon-strip" aria-label="Technology logos"></div>
+        <p class="skills-hover-hint" id="skills-hover-hint">Hover a skill to highlight related projects.</p>
+
+        <div class="skills-categories-grid">
+          <div class="skill-group">
+            <h3 class="skill-group-title">Programming &amp; Scripting</h3>
+            <p class="skill-group-items">Python (Scikit-learn, PyTorch) &middot; C &middot; SQL &middot; Git &middot; Bash &middot; Java</p>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Machine Learning</h3>
+            <p class="skill-group-items">Supervised &amp; Unsupervised Learning &middot; Model Selection</p>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Data Science</h3>
+            <p class="skill-group-items">Data Mining &middot; Exploratory Data Analysis &middot; Data Wrangling &middot; Feature Engineering</p>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Data Analysis</h3>
+            <p class="skill-group-items">Pandas &middot; NumPy &middot; Seaborn &middot; Matplotlib &middot; Jupyter</p>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="skill-group-title">Full-Stack Development</h3>
+            <p class="skill-group-items">HTML &middot; CSS &middot; JavaScript &middot; ReactJS &middot; REST APIs &middot; FastAPI &middot; NodeJS</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get In Touch & Footer -->
+    <footer id="contact" class="section contact-section" data-observe>
+      <div class="container narrow-container">
+        <div class="section-header">
+          <h2 class="section-heading">Get In Touch</h2>
+          <p class="section-subtitle">Email me or message me on LinkedIn. I read both.</p>
+        </div>
+
+        <p class="contact-email-line">
+          Prefer email? Write to <a href="mailto:tahmidanwarmubin@gmail.com" class="inline-link">tahmidanwarmubin@gmail.com</a>.
+        </p>
+
+        <div class="contact-primary-actions">
+          <a href="mailto:tahmidanwarmubin@gmail.com" class="btn-primary">
+            <span>Email me</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/tmubin" target="_blank" rel="noopener noreferrer" class="btn-secondary-pill">
+            <span>LinkedIn</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+
+        <div class="footer-social-bar">
+          <button type="button" class="footer-chip" id="share-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+            <span>Share</span>
+          </button>
+
+          <a href="https://www.linkedin.com/in/tmubin" target="_blank" rel="noopener noreferrer" class="footer-chip">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+
+          <a href="https://www.facebook.com/tahmidanwar.mobin/" target="_blank" rel="noopener noreferrer" class="footer-chip">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+            <span>Facebook</span>
+          </a>
+
+          <button type="button" class="footer-chip" id="copy-link-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>Copy Link</span>
+          </button>
+        </div>
+
+        <p class="copyright-text">&copy; 2026 Tahmid Anwar Mubin. All rights reserved.</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Dedicated Case Study View (Opens on clicking "View case study ->") -->
+  <section id="case-study-view" class="case-study-section hidden" aria-live="polite">
+    <div class="container case-study-container" id="case-study-content"></div>
+  </section>
+
+  <!-- Floating Bottom-Right Controls -->
+  <div class="floating-controls">
+    <button type="button" class="fab-btn hidden" id="scroll-top-btn" aria-label="Scroll to top" title="Back to top">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="12" y1="19" x2="12" y2="5"></line>
+        <polyline points="5 12 12 5 19 12"></polyline>
+      </svg>
+    </button>
+
+    <button type="button" class="fab-btn" id="quick-chat-btn" aria-label="Quick message" title="Quick message">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+    </button>
+
+    <button type="button" class="fab-btn" id="theme-toggle-btn" aria-label="Toggle color theme" title="Toggle Dark / Light mode">
+      <svg id="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+      </svg>
+      <svg id="theme-icon-sun" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="5"></circle>
+        <line x1="12" y1="1" x2="12" y2="3"></line>
+        <line x1="12" y1="21" x2="12" y2="23"></line>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+        <line x1="1" y1="12" x2="3" y2="12"></line>
+        <line x1="21" y1="12" x2="23" y2="12"></line>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Command Palette Search Modal -->
+  <div class="modal-backdrop hidden" id="command-modal" role="dialog" aria-modal="true" aria-label="Command palette search">
+    <div class="command-dialog">
+      <div class="command-input-row">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="command-search-icon">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="command-input" class="command-input" placeholder="Search sections, projects, or actions..." autocomplete="off" />
+        <button type="button" class="command-close-btn" id="close-search-btn" aria-label="Close search">&times;</button>
+      </div>
+      <div class="command-results" id="command-results"></div>
+      <div class="command-footer">
+        <div class="command-shortcuts">
+          <span><kbd>&uarr;&darr;</kbd> Navigate</span>
+          <span><kbd>Enter</kbd> Select</span>
+          <span><kbd>Esc</kbd> Close</span>
+        </div>
+        <span id="command-count">0 results</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Contact Drawer / Modal -->
+  <div class="modal-backdrop hidden" id="chat-modal" role="dialog" aria-modal="true" aria-label="Quick message">
+    <div class="chat-dialog">
+      <div class="chat-header">
+        <div>
+          <h3 class="chat-title">Message Tahmid Anwar Mubin</h3>
+          <p class="chat-sub">Opens your mail client directly to tahmidanwarmubin@gmail.com</p>
+        </div>
+        <button type="button" class="command-close-btn" id="close-chat-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="quick-mail-form" class="chat-form">
+        <label class="chat-label">
+          <span>Subject</span>
+          <input type="text" id="mail-subject" class="chat-input" placeholder="ML / Data Science Opportunity or Project Inquiry" required />
+        </label>
+        <label class="chat-label">
+          <span>Message</span>
+          <textarea id="mail-body" class="chat-textarea" rows="4" placeholder="Hi Tahmid, I saw your portfolio and would love to connect..." required></textarea>
+        </label>
+        <div class="chat-actions">
+          <button type="button" class="btn-secondary-pill" id="copy-email-btn">Copy Email</button>
+          <button type="submit" class="btn-primary">Send Email &rarr;</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
